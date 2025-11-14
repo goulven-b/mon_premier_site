@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breizh.sailing</title>
+</head>
+<body>
+  <style>
+    #accueil {
+  background-color: rgb(0, 150, 200);
+}
+
+.aaa {
+  color:red;
+}
+.bbb {
+  color:orange;
+}
+.ccc{
+  color:blue;
+}
+.ddd{
+  color:green;
+}
+.eee{
+  color:pink;
+}
+.fff{
+  color:purple
+}
+.d3 {
+  color:green;
+}
+.d2 {
+  color:orange;
+}
+.d1 {
+  color:red;
+}
+#histoire {
+  color:red;
+}
+#enclubouenloisir {
+  color:orange;
+}
+#supports {
+  color:blue;
+}
+#competition {
+  color:green;
+}
+#formationmoniteur {
+  color:purple;
+}
+
+    .slider-container {
+      width: 600px;
+      position: relative;
+      margin: 40px auto;
+      height: 400px;
+      overflow: hidden;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0,2)
+    }
+
+   .slide-input {
+     display: none;
+    }
+
+   .slide-img {
+     width: 100%;
+     height: 100%;
+     position: absolute;
+     top: 0;
+     left: 0;
+     opacity: 0;
+     object-fit: cover;
+     transition: opacity 0.8s ease-in-out;
+    }
+
+    #slide-dot-1:checked ~ .slides .img-1,
+    #slide-dot-2:checked ~ .slides .img-2,
+    #slide-dot-3:checked ~ .slides .img-3,
+    #slide-dot-4:checked ~ .slides .img-4,
+    #slide-dot-5:checked ~ .slides .img-5 {
+      opacity: 1;
+    }
+
+   .menu {
+     position: absolute;
+     left: 50%;
+     z-index: 10;
+     bottom: 15px;
+     transform: translateX(-50%);
+     gap: 8px;
+     display: flex;
+    }
+
+   .menu label {
+     cursor: pointer;
+     transition: background 0.3s;
+     width: 12px;
+     height: 12px;
+     background: #ccc;
+     border-radius: 50%;
+    }
+    
+   .menu label:hover {
+     background: #1c87c9;
+   }
+    
+    #slide-dot-1:checked ~ .menu label[for="slide-dot-1"],
+    #slide-dot-2:checked ~ .menu label[for="slide-dot-2"],
+    #slide-dot-3:checked ~ .menu label[for="slide-dot-3"],
+    #slide-dot-4:checked ~ .menu label[for="slide-dot-4"],
+    #slide-dot-5:checked ~ .menu label[for="slide-dot-5"] {
+      background: #1c87c9;
+    }
+    
+    </style>
+
+
+  
+  <h1 id="accueil"><em>La Voile en Bretagne</em></h1>
+  <center><img src="https://media.ouest-france.fr/v1/pictures/MjAyNTA5ZTY5M2VkNDdiN2VkNjY0YmFlYjg2MTQ5MjY2NDlhNzU?width=630&height=354&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=2875ed79b6cf0d80e991bfad0b333c37456ca3d1b02e5b0dd23959371eb55acc" width=750></center>
+  <p>Vous vous êtes renseignés pour vos vacances en Bretagne et vous venez découvrir nos magnifiques spots de navigation ?<br> Alors vous êtes tombés sur la bonne page web pour découvrir le merveilleux univers de la voile ! </p>
+ <h2>Table des matières</h2> <table>
+    <thead>
+      <tr>
+        <th><a href="#histoire">Histoire</a></th>
+        <th><a href="#enclubouenloisir">En club ou en loisir</a></th>
+        <th><a href="#supports">Supports</a></th>
+        <th><a href="#competition">Compétition</a></th>
+        <!--<th><a href="#debuterensolo">Débuter en solo</a></th>-->
+        <th><a href="#formationmoniteur">Formation moniteur</a></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="aaa">Début de la voile</td>
+        <td class="bbb">Quels club</td>
+        <td class="ccc">Optimist</td>
+        <td class="ddd">Régate</td>
+        <!--<td class="eee">trouver du matos</td>-->
+        <td class="fff">Comment on devient mono</td>
+      </tr>
+      <tr>
+        <td class="aaa">Grands navigateurs</td>
+        <td class="bbb">Comment débuter la voile</td>
+        <td class="ccc">Catamaran</td>
+        <td class="ddd">Grandes competitions</td>
+        <!--<td class="eee">choisir son gréement</td>-->
+      </tr>
+      <tr>
+        <td class="aaa">La voile actuelle</td>
+        <td></td>
+        <td class="ccc">Dériveurs</td>
+        <td class="ddd">Championnats de France</td>
+        <!--<td class="eee">Règles fondamentales pour sortir seul</td>-->
+      </tr>
+      <tr>
+        <td></td>
+        <td></td>
+        <td class="ccc">Planche à voile</td>
+      </tr>
+      <tr>
+        <td></td>
+        <td></td>
+        <td class="ccc">Wingfoil</td>
+        <td></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h2 id="histoire">Histoire</h2>
+  <h3>débuts de la voile</h3>
+  <p>La voile a débutée environ en <em>-5000</em> avant J.C. Ce sont les <strong>Égyptiens</strong> qui ont débutés à naviguer sur le Nil avec des voiles carrées et des rames.<br>Ensuite ce sont les <strong>Chinois</strong> qui ont eu aussi des bateaux à voile vers <em>-3000</em> et ont inventés la <strong>boussole</strong> et le <strong>gouvernail</strong> vers <em>-500</em> avant J.C.<br>Sont venus ensuites les <strong>galères romaines</strong> et les <strong>drakkars vikings</strong>.<br>En <em>1492</em> avec Christophe Colomb sont arrivés les <strong>caravelles</strong> et les <strong>gallions</strong> au <em>17e-18e siècle</em>. Les suivants seront les <strong>clippers</strong> au <em>19e</em> puis les <strong>bateaux à vapeur</strong>. </p>
+  <h3>Grands navigateurs</h3>
+  <p>Il y a eu de nombreux grands navigateurs dans le monde :<br>
+    </p>
+  <ul>
+    <li>La course à la navigation débute au 15e siècle avec <strong>Henri le navigateur</strong> qui ira jusqu'aux <em>Açores</em> en <em>1427</em> et jusqu'au <em>Cap Vert</em> la decennie suivante</li>
+    <li>Le prochain est <strong>Bartolomeu Dias</strong> qui franchira le <em>Cap de Bonne Éspérance</em> en <em>1488</em></li>
+    <li>Le plus célèbre est sans doute. <strong>Christophe Colomb</strong> qui découvrira <em>L'Amérique</em> en <em>1492</em></li>
+    <li>Il y en aura encore bien d'autres comme <strong>Vasco de Gamma</strong> pour <em>L'Inde par le Sud</em> en <em>1498</em></li>
+    <li>Il y a encore <strong>Magellan</strong> qui atteindra les <em>Phillipines</em> en <em>1521</em></li>
+  </ul>
+  <h3>La voile actuelle</h3>
+  <p>La voile actuelle est bien plus moderne. Les bateaux ne sont plus faits pour l'exploration mais pour des courses spécifiques. Les bateaux sont des habitables pour la plupart et durent généralement moins longtemps. La voile actuelle c'est aussi la <strong>formation</strong> des jeunes dans des écoles de voiles et les <strong>compétitions</strong>. </p>
+
+  
+  <h2 id="enclubouenloisir">En club ou en loisir</h2>
+  <h3>quel club</h3>
+  <p>Choisir son club pour en faire à l'année ou en loisir cet été. Un club doit avoir plusieurs conditions réunies pour en faire un bon club.</p>
+  <ul>
+    <li>Un club doit être le plus proche possible de chez vous. Je vous garanti que le trajet c'est long, surtout si on en fait régulièrement.</li>
+    <li>Un club doit avoir du matériel disponible, surtout si vous débutez en voile.</li>
+    <li>Un club doit avoir une bonne ambiance de vie. Un club où moniteurs et pratiquants sont en conflits, c'est très désagréable.</li>
+  </ul>
+  Voici quelques sites d'écoles de voiles Bretonnes :<br>
+  <a href="https://brestbretagnenautisme.fr/">Brest Bretagne Nautisme</a><br>
+  <a href="https://www.carantec-nautisme.com/voile-kayak/">Carantec Nautisme</a><br>
+  <a href="https://www.cnlorient.com/">Centre Nautique de Lorient</a><br>
+  
+  <h3>Comment débuter la voile </h3>
+    <p>Pour débuter la voile c'est simple.<br>Il suffit de le vouloir ! Vous connaissez un club pas loin et vous voulez pratiquer ? Allez-voir ils seront ravis de vous accueilir parmis eux.<br> Pour débuter, il faut savoir qu'un bateau n'avance pas tout seul et qu'il n'y aura pas de moteur ! C'est pourquoi il faudra chercher à <em>border</em> sa voile, c'est-à-dire tirer sur l'écoute. Aussi, il vous faudra connaître que l'on ne peut pas avancer fâce au vent.<br> Voici 2 schémas simples pour expliquer rapidement les directions par rapport au vent et différentes choses trouvables sur un bateau :</p>
+  
+    <img src="https://media.bateaux.com/bateaux/22640/apprendre-la-navigation-vocabulaire-marin-voile-1.webp" width="500">
+    <img src="https://www.samboat.fr/blog/uploads/2022/05/Bateau-SamBoat-01.png" width="500">
+  
+  <h2 id="supports">supports</h2>
+  <h3>Optimist</h3>
+  <p>Vous voudriez un bon support pour commencer ?<br> Choisissez l'optismist ! Ce support pour les <strong>6-12 ans</strong> est parfait pour <strong>débuter</strong>. C'est un petit dériveur à une coque muni d'une voile d'une baume pas obligatoire pour commencer, d'un safran et une dérive. À son bord vous allez découvrir les premieres notions de direction par rapport au vent et bien plus encore ! <br> En solitaire ou en double l'optimist est un bon support pour débuter la navigation à la voile.</p>
+  <h3>Catamaran</h3>
+  <p>Comment parler de la voile sans citer les catamarans ?<br> Je suis certain que vous en avez déja vus, ces magnifiques multicoques sont parfaits pour des sensations fortes ! En double <strong>à partir de 12 ans</strong>, le catamarans à 2 coques et 2 voiles pour 2 fois plus de <strong>sensations</strong>. Avec une grand-voile, un foc, et un spi si vous le désirez le catamaran vous emmènera pour des belles navigations. Et si vous aimez volez au dessus de l'eau, venez découvrir son trapèze !</p>
+  <h3>Dériveur</h3>
+  <p>L'alternative à l'optimist pour les plus grands, le dériveur.<br>Pour découvrir le rappel et le désalage continu, le dériveur est fait pour cela ! Il y a plusieurs versions comme le RSfeva un peu plus calme ou le laser très ardent. Attention à bien savoir tourner le bateau sinon direction le Plouf ! Monocoque avec mât et baume, le dériveur est un bon moyen de découvrir en <strong>plus apronfondi</strong> des notions de voile. Pour tout les <strong>plus de 12 ans</strong>, le dériveur est fait pour vous !</p>
+  <h3>Planche à voile</h3>
+  <p>Vous venez découvrir la navigation au ras de l'eau, voici la planche à voile !<br>Sur ce support, vous êtes au ras de l'eau pour découvrir la mer. Avec simplement une planche et voile, vous êtes déja dans le harnais pour <strong>sensations</strong> fortes ! Même si au début la chute est garantie, avec un bon niveau on peut aller plus vite que n'importe qui ! Pour les <strong>plus de 10 ans</strong>, la planche à voile n'attend plus que vous !</p>
+  <h3>Wingfoil</h3>
+  <p>Une alternative à la planche à voile, le wingfoil !<br>Cette fois-ci, on remplace la voile par une aile et l'aileron par un foil et vous voila en train de volez ! La wing pour tout les <strong>plus de 12 ans</strong> garantie chutes et <strong>sensations</strong> extrêmes ! Le wingfoil est un très bon moyen de découvrir le vol au dessus de l'eau tout en s'amusant ! </p>
+  
+  <div class="slider-container">
+    <!-- Boutons radio -->
+    <input type="radio" name="slides" id="slide-dot-1" class="slide-input" checked>
+    <input type="radio" name="slides" id="slide-dot-2" class="slide-input">
+    <input type="radio" name="slides" id="slide-dot-3" class="slide-input">
+    <input type="radio" name="slides" id="slide-dot-4" class="slide-input">
+    <input type="radio" name="slides" id="slide-dot-5" class="slide-input">
+
+    <!-- Images -->
+    <div class="slides">
+      <img src="https://media.bateaux.com/src/images/news/articles/ima-ecole-de-voile-deriveur-optimist-48534.webp" class="slide-img img-1" alt="Image 1">
+      <img src="https://img.nauticexpo.fr/images_ne/photo-mg/24979-5388395.webp" class="slide-img img-2" alt="Image 2">
+      <img src="https://media.boatindustry.fr/boatindustry/30643/voile-legere-jeux-olympiques-deriveur-1.webp" class="slide-img img-3" alt="Image 3">
+      <img src="https://img-4.linternaute.com/8tzCYBcYs1v91Ijhfbf_Fw3hqZI=/1500x/smart/5774011cb7594ac19b72c9f41745b73e/ccmcms-linternaute/10776443.jpg" class="slide-img img-4" alt="Image 4">
+      <img src="https://www.attitude-manche.fr/wp-content/uploads/2024/02/wingfoil-agon-coutaninville-626x420.jpg" class="slide-img img-5" alt="Image 5">
+    </div>
+
+    <div class="menu">
+      <label for="slide-dot-1"></label>
+      <label for="slide-dot-2"></label>
+      <label for="slide-dot-3"></label>
+      <label for="slide-dot-4"></label>
+      <label for="slide-dot-5"></label>
+    </div>
+  </div>
+
+  
+  <h2 id="competition">Compétition</h2>
+  <h3>Régate</h3>
+  <p>Ça y est, vous êtes sur un bateau et vous voudriez naviguer en compétition ?<br>Alors la régate est faite pour vous !</p>
+  <p>Voici un schéma simple sur les différents niveaux en voile :</p>
+  <table>
+    <thead>
+      <tr>
+        <th class="d3">Niveau débutant : D3</th>
+        <th class="d2">Niveau confirmé : D2</th>
+        <th class="d1">Niveau professionel : D1</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="d3">régate de bassin</td>
+        <td class="d2">régate de ligue</td>
+        <td class="d1">championnats</td>
+      </tr>
+      <tr>
+        <td class="d3">Départementale</td>
+        <td class="d2">régionale</td>
+        <td class="d1">Nationale</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>La régate est un ensemble de 4 ou 5 courses allant d'une heure à 20min la manche.
+  Après un total des points, celui avec le moins de points remporte la régate !</p>
+  <h3>Grandes compétitions</h3>
+  <p>Des grandes compétitions, il y en a beaucoup.<br>
+  Voici une petie liste des plus mythiques régates du monde :</p>
+  <ul>
+    <li>Le VendéeGlobe</li>
+    <li>La Route du Rhôme</li>
+    <li>L'America'cup</li>
+    <li>Le trophée Jules Vernes</li>
+    <li>La solitaire du Figaro</li>
+    <li>La Volvo Ocean Race</li>
+    <li>La Transat Jacques-Vabre</li>
+    <li>La Tall ships'race</li>
+  </ul>
+  <p>Maintenant à vous de vous y lancer !</p>
+  <h3>Championnats de France</h3>
+  <p>Les Championnats de France se déroulent 2 fois dans l'année.<br>Il y a les Championnats de France De printemps et d'été. Ces deux championnats sont de grandes régates qui se déroulent sur plusieurs jours.<br>Pour y participer, il vous faut un niveau D2 minimum pour participer aux régates de ligue. Ces régates régionales vous donneront un total de points et un coefficient qui vous classera sur le site de la FFV dans votre région. Ensuite, chaque région a un nombre de place prédéfini pour les garçons et filles. Si vous êtes sélectionnés, votre ligue se chargera de vous assister sur les championnats.<br> Attention, celui de printemps compte dans les points de celui d'été, qui est le véritable championnat de France. Celui de printemps est une qualification en quelques sortes.</p>
+  <!--<h2 id="debuterensolo">débuter en solo</h2>
+  <h3>Trouver du matos</h3>
+  <h3>Choisir son gréement</h3>
+  <h3>Règles fondamentales pour sortir seul</h3>-->
+  <h2 id="formationmoniteur">Formation moniteur</h2>
+  <h3>Comment on devient mono ?</h3>
+  <p>Comment devenir moniteur de voile, <br>c'est simple, il vous faut :</p>
+  <ol>
+    <li>Un niveau 4 sur un support</li>
+    <li>Le permis bateau</li>
+    <li>Un PSC1 ou un équivalent</li>
+    <li>16 ans ou plus</li>
+    <li>Une licence FFVoile</li>
+    <li>Un certificat médical pour la voile</li>
+  </ol>
+  <p>À ce moment vous pouvez passer votre formation moniteur dans une école de voile qui le propose auprès d'un formateur FFV.<br>Finalement c'est pas compliqué de devenir moniteur de voile ! Profitez au max !</p>
+  </body>
+</html>
