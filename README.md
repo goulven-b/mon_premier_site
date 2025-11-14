@@ -1,2 +1,2 @@
-# mon_premier_site
-Un dépôt pour mon premier site de SNT
+# Breizh_sailing
+Le monde de la voile sur nos côtes bretonnes
